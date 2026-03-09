@@ -1,0 +1,18 @@
+cat – view file content
+
+cat file.txt
+
+
+less – view large file
+
+less file.txt
+
+
+head – first 10 lines
+
+head file.txt
+
+
+tail – last 10 lines
+
+tail file.txt

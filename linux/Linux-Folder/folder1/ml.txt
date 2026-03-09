@@ -1,0 +1,11 @@
+HELLO WORLD
+pwd, ls, cd, mkdir, rmdir
+touch, cp, mv, rm
+cat, less, head, tail
+chmod, chown
+ps, top, kill
+df, du, free
+find, grep
+tar, zip, unzip
+ping, curl, wget
+sudo, apt
